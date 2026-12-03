@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>Flagsmith/renovate-config:security-only"],
+  "postUpdateOptions": ["gomodTidy"],
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "enabled": true
+    },
+    {
+      "description": "Update direct Go dependencies only, as Dependabot did.",
+      "matchManagers": ["gomod"],
+      "matchDepTypes": ["require"],
+      "enabled": true
+    }
+  ]
+}
