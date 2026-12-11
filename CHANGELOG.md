@@ -1,5 +1,33 @@
 # Changelog
 
+## [0.12.1](https://github.com/Flagsmith/terraform-provider-flagsmith/compare/v0.12.0...v0.12.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** Bump golang.org/x/crypto and google.golang.org/grpc ([#250](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/250)) ([3f4606e](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/3f4606e5217e3301467007dd0d9df1eb592e4d6d))
+
+
+### CI
+
+* Add release-please and bring CHANGELOG up to date ([#247](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/247)) ([bfe0ce3](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/bfe0ce3fc461293d725d6a22e26b9a395dc97606))
+* Pin GitHub Actions to commit SHAs ([#257](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/257)) ([3807a86](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/3807a86e4ed5acbcbdcc15087b6a4359b78faf23))
+
+
+### Dependency Updates
+
+* Bump google.golang.org/grpc from 1.82.1 to 1.83.2 ([#251](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/251)) ([c1c78cb](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/c1c78cb11f2bb6fd5318d7e36eeeaad806b781b4))
+* Update crazy-max/ghaction-import-gpg action to v7.1.0 ([#265](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/265)) ([461511d](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/461511dba40e94411f9400e127a6de62f18a3c2b))
+* Update module github.com/yuin/goldmark to v1.7.17 [SECURITY] ([#259](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/259)) ([bb790b6](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/bb790b6e035b807f87d6a64dcb6d6a78840b53fa))
+* Update module golang.org/x/crypto to v0.59.0 [SECURITY] ([#260](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/260)) ([8b6dbd8](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/8b6dbd832457a75b8f6686178b6e66716ea17904))
+* Update module golang.org/x/mod to v0.40.0 [SECURITY] ([#261](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/261)) ([ced97f4](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/ced97f4972b8e7e085c6c44e9213cada46b8b29e))
+* Update module golang.org/x/net to v0.64.0 [SECURITY] ([#266](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/266)) ([3553966](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/3553966bf9eb7c6d9c376c94f7da01e80d99d031))
+
+
+### Other
+
+* Replace Dependabot with Renovate ([#258](https://github.com/Flagsmith/terraform-provider-flagsmith/issues/258)) ([d79557b](https://github.com/Flagsmith/terraform-provider-flagsmith/commit/d79557b025ac94dcdad959e62fa05c933e350023))
+
 ## [0.12.0](https://github.com/Flagsmith/terraform-provider-flagsmith/compare/v0.11.0...v0.12.0) (2026-08-26)
 
 
